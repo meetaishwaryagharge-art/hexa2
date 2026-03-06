@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HexaTP | Bangladesh Transfer Pricing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-dark: #050a14;
+            --bg-darker: #01040a;
+            --accent: #f5c400;
+            --accent-glow: rgba(245, 196, 0, 0.3);
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --text-slate: #94a3b8;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* --- SLEEK NAV --- */
+        header {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 1200px;
+            z-index: 1000;
+            background: rgba(11, 29, 53, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 100px;
+            padding: 10px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { font-weight: 800; font-size: 20px; text-transform: uppercase; }
+        .logo span { color: var(--accent); }
+
+        nav ul { list-style: none; display: flex; gap: 25px; margin: 0; padding: 0; }
+        nav a { text-decoration: none; color: #ccc; font-size: 14px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--accent); }
+
+        .btn-main {
+            background: var(--accent);
+            color: #000;
+            padding: 10px 25px;
+            border-radius: 100px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 10px 20px var(--accent-glow);
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn-main:hover { transform: translateY(-3px); background: #fff; color: #000; }
+
+        /* hero */
+        .hero {
+            padding: 160px 0 100px;
+            /* Added background image with overlay */
+            background: linear-gradient(180deg, rgba(5, 10, 20, 0.85), rgba(1, 4, 10, 0.95)), 
+                        url('https://www.outlooktravelmag.com/media/bangladesh-1-1611923974.profileImage.2x-jpg-webp.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax effect */
+        }
+
+        .hero h1 { font-weight: 700; font-size: 48px; }
+        .hero p { color: var(--text-slate); max-width: 600px; }
+
+        .btn-accent {
+            background: var(--accent);
+            color: black;
+            font-weight: 600;
+            padding: 12px 30px;
+            border-radius: 40px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-accent:hover { box-shadow: 0 0 20px var(--accent-glow); }
+
+        /* glass cards */
+        .glass-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 30px;
+            height: 100%;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .glass-card:hover { transform: translateY(-6px); border-color: var(--accent); }
+
+        /* section titles */
+        .section-title { font-weight: 700; font-size: 34px; margin-bottom: 40px; }
+
+        /* regulation box */
+        .reg-box {
+            padding: 25px;
+            border-left: 3px solid var(--accent);
+            background: var(--card-bg);
+            margin-bottom: 20px;
+            height: 100%;
+        }
+
+        .container h5 { color: var(--accent); margin-bottom: 15px; }
+
+        /* Triangle icon */
+        .arrow { font-size: 18px; color: var(--accent); display: block; margin-bottom: 10px; transition: 0.3s; }
+        .rotate { transform: rotate(90deg); }
+
+        /* hidden content */
+        .content { display: none; margin-top: 15px; line-height: 1.7; color: var(--text-slate); font-size: 0.95rem; }
+
+        /* CTA */
+        .cta {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(180deg, var(--bg-darker), var(--bg-dark));
+        }
+
+        .contact-footer {
+            padding: 100px 5%;
+            text-align: center;
+            background: linear-gradient(0deg, #102444 0%, var(--bg-dark) 100%);
+        }
+
+        footer { padding: 20px; text-align: center; color: var(--text-slate); font-size: 14px; }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">HEXA<span>TP</span></div>
+        <nav class="d-none d-md-block">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="solution.html">Solutions</a></li>
+                <li><a href="#">Countries</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="mailto:md@hexatp.com" class="btn-main">Get Started</a>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1>Transfer Pricing<br>Bangladesh</h1>
+                    <p>Align your cross-border operations with the Income Tax Act 2023. Ensure full compliance with NBR requirements for international transactions and avoid heavy penalties.</p>
+                    <a href="#consult" class="btn btn-accent mt-3">Book Free Consultation</a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Flag_of_Bangladesh.svg" class="img-fluid rounded shadow-lg" style="max-height: 250px; border: 1px solid var(--glass-border);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Bangladesh TP Overview</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <p style="color:var(--text-slate);">
+                        Transfer Pricing regulations in Bangladesh are governed by Chapter XI (Sections 233 to 239) of the <strong>Income Tax Act 2023</strong>. The National Board of Revenue (NBR) enforces the Arm’s Length Principle (ALP) for all international transactions between associated enterprises.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <p style="color:var(--text-slate);">
+                        Compliance is strictly monitored through mandatory disclosures in the tax return and threshold-based TP reports. The NBR's Transfer Pricing Cell is increasingly active in auditing multinational enterprises (MNEs) to prevent base erosion and profit shifting.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Regulatory Framework</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="reg-box">
+                        <h5>Income Tax Act 2023</h5>
+                        <p style="color:var(--text-slate)">Sections 233-239 establish the legal mandate for ALP and provide the NBR with power to adjust prices.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="reg-box">
+                        <h5>Rule-based Guidance</h5>
+                        <p style="color:var(--text-slate)">Detailed rules prescribe the five standard OECD methods (CUP, RPM, CPM, PSM, TNMM) for computing ALP.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="reg-box">
+                        <h5>Unified Reporting</h5>
+                        <p style="color:var(--text-slate)">Taxpayers must submit a 'Statement of International Transactions' with their annual income tax return.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Documentation Pillars</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="glass-card" onclick="toggleContent('content1', 'arrow1')">
+                        <span class="arrow" id="arrow1">▶ TP Statement</span>
+                        <p style="color:var(--text-slate)">Mandatory for all entities with international transactions.</p>
+                        <div class="content" id="content1">
+                            <p>Every person entering into an international transaction must furnish a <strong>Statement of International Transactions</strong> along with their annual return of income.</p>
+                            <p>This requirement applies regardless of the transaction volume, ensuring the NBR has visibility into all cross-border related party activities.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="glass-card" onclick="toggleContent('content2', 'arrow2')">
+                        <span class="arrow" id="arrow2">▶ TP Documentation (TPD)</span>
+                        <p style="color:var(--text-slate)">Required for transactions exceeding BDT 30 Million.</p>
+                        <div class="content" id="content2">
+                            <p>Entities with aggregate international transactions exceeding <strong>BDT 3 Crore (30 Million)</strong> must maintain contemporaneous TP documentation.</p>
+                            <p>This study must include functional (FAR) analysis, benchmarking, and the justification for the selected TP method.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="glass-card" onclick="toggleContent('content3', 'arrow3')">
+                        <span class="arrow" id="arrow3">▶ Chartered Accountant Certificate</span>
+                        <p style="color:var(--text-slate)">Certification required for high-volume transactions.</p>
+                        <div class="content" id="content3">
+                            <p>For transactions exceeding <strong>BDT 3 Crore</strong>, a report from a Chartered Accountant (as per Section 238) must be submitted to the NBR.</p>
+                            <p>Failure to furnish this report can lead to significant penalties under Section 272 of the Income Tax Act 2023.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Our Services in Bangladesh</h2>
+            <div class="row g-4">
+                <div class="col-lg-3">
+                    <div class="glass-card text-center">
+                        <h5>TP Documentation</h5>
+                        <p style="color:var(--text-slate)">Preparation of Local and Master files aligned with NBR standards.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="glass-card text-center">
+                        <h5>CA Certification</h5>
+                        <p style="color:var(--text-slate)">Facilitating independent Accountant’s Reports for NBR submission.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="glass-card text-center">
+                        <h5>Benchmarking</h5>
+                        <p style="color:var(--text-slate)">Economic analysis using local and regional comparable data.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="glass-card text-center">
+                        <h5>Audit Defense</h5>
+                        <p style="color:var(--text-slate)">Strategic support during TP assessments by the NBR TP Cell.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="consult">
+        <div class="container">
+            <h2>Compliant Operations in Dhaka</h2>
+            <p style="color:var(--text-slate)">Our specialized team helps you navigate the intricacies of the new Income Tax Act 2023.</p>
+            <a class="btn btn-accent mt-3">Contact Bangladesh Team</a>
+        </div>
+    </section>
+
+    <section class="contact-footer">
+        <span class="text-warning text-uppercase fw-bold">Secure Your Future</span>
+        <h2 class="mt-3">Ready for a Professional Consultation?</h2>
+        <a href="mailto:md@hexatp.com" class="btn-main px-5 py-3 fs-5 mt-4">md@hexatp.com</a>
+        <p class="mt-4 text-secondary">Contact our Managing Director for a confidential consultation on your Bangladesh Transfer Pricing compliance.</p>
+    </section>
+
+    <footer>
+        © 2026 HexaTP – Transfer Pricing Intelligence Platform
+    </footer>
+
+    <script>
+        function toggleContent(contentId, arrowId) {
+            let content = document.getElementById(contentId);
+            let arrow = document.getElementById(arrowId);
+
+            if (content.style.display === "block") {
+                content.style.display = "none";
+                arrow.classList.remove("rotate");
+            } else {
+                content.style.display = "block";
+                arrow.classList.add("rotate");
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

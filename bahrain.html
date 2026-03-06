@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HexaTP | Bahrain Transfer Pricing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-dark: #050a14;
+            --bg-darker: #01040a;
+            --accent: #f5c400;
+            --accent-glow: rgba(245, 196, 0, 0.3);
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --text-slate: #94a3b8;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 1200px;
+            z-index: 1000;
+            background: rgba(11, 29, 53, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 100px;
+            padding: 10px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { font-weight: 800; font-size: 20px; text-transform: uppercase; }
+        .logo span { color: var(--accent); }
+
+        nav ul { list-style: none; display: flex; gap: 25px; margin: 0; padding: 0; }
+        nav a { text-decoration: none; color: #ccc; font-size: 14px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--accent); }
+
+        .btn-main {
+            background: var(--accent);
+            color: #000;
+            padding: 10px 25px;
+            border-radius: 100px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 10px 20px var(--accent-glow);
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .btn-main:hover { transform: translateY(-3px); background: #fff; color: #000; }
+
+       .hero {
+            padding: 160px 0 100px;
+            /* Added background image with overlay */
+            background: linear-gradient(180deg, rgba(5, 10, 20, 0.85), rgba(1, 4, 10, 0.95)), 
+                        url('https://images.travelandleisureasia.com/wp-content/uploads/sites/2/2019/05/Balance-in-Bahrain-feature.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallax effect */
+        }
+
+        .hero h1 { font-weight: 700; font-size: 48px; }
+        .hero p { color: var(--text-slate); max-width: 600px; }
+
+        .btn-accent {
+            background: var(--accent);
+            color: black;
+            font-weight: 600;
+            padding: 12px 30px;
+            border-radius: 40px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .glass-card {
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 30px;
+            height: 100%;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .glass-card:hover { transform: translateY(-6px); border-color: var(--accent); }
+
+        .section-title { font-weight: 700; font-size: 34px; margin-bottom: 40px; }
+
+        .reg-box {
+            padding: 25px;
+            border-left: 3px solid var(--accent);
+            background: var(--card-bg);
+            margin-bottom: 20px;
+            height: 100%;
+        }
+
+        .container h5 { color: var(--accent); margin-bottom: 15px; }
+
+        .arrow { font-size: 18px; color: var(--accent); display: block; margin-bottom: 10px; transition: 0.3s; }
+        .rotate { transform: rotate(90deg); }
+
+        .content { display: none; margin-top: 15px; line-height: 1.7; color: var(--text-slate); font-size: 0.95rem; }
+
+        .cta {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(180deg, var(--bg-darker), var(--bg-dark));
+        }
+
+        .contact-footer {
+            padding: 100px 5%;
+            text-align: center;
+            background: linear-gradient(0deg, #102444 0%, var(--bg-dark) 100%);
+        }
+
+        footer { padding: 20px; text-align: center; color: var(--text-slate); font-size: 14px; }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">HEXA<span>TP</span></div>
+        <nav class="d-none d-md-block">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="solution.html">Solutions</a></li>
+                <li><a href="#">Countries</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="mailto:md@hexatp.com" class="btn-main">Get Started</a>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1>Transfer Pricing<br>Bahrain</h1>
+                    <p>Comprehensive guidance on Bahrain's Transfer Pricing landscape, focusing on CbC Reporting and the evolving regulatory framework under the National Bureau for Revenue (NBR).</p>
+                    <a href="#contact" class="btn btn-accent mt-3">Book Free Consultation</a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Flag_of_Bahrain.svg" class="img-fluid rounded shadow-lg" style="max-height: 300px; border: 1px solid var(--glass-border);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Overview</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <p style="color:var(--text-slate);">
+                        Bahrain, as a member of the OECD Inclusive Framework on BEPS, has committed to international tax transparency standards. Currently, the primary focus in Bahrain is on Country-by-Country Reporting (CbCR) for large multinational enterprises (MNEs).
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <p style="color:var(--text-slate);">
+                        While comprehensive local TP bylaws are evolving, the National Bureau for Revenue (NBR) emphasizes the importance of the Arm's Length Principle for all cross-border transactions to ensure fair tax practices within the Kingdom.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Key Compliance Pillars</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="reg-box">
+                        <h5>BEPS Action 13</h5>
+                        <p style="color:var(--text-slate)">Bahrain follows the OECD Minimum Standards, specifically focusing on transparency and reporting for MNE groups.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="reg-box">
+                        <h5>Arm's Length Basis</h5>
+                        <p style="color:var(--text-slate)">NBR expects related party transactions to be conducted as if they were between independent third parties.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="reg-box">
+                        <h5>AEOI Commitments</h5>
+                        <p style="color:var(--text-slate)">Automatic Exchange of Information ensures that Bahrain shares financial data with global tax jurisdictions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Reporting Requirements</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="glass-card" onclick="toggleContent('content1', 'arrow1')">
+                        <span class="arrow" id="arrow1">▶ Master File</span>
+                        <p style="color:var(--text-slate)">Standardized information relevant to all MNE group members.</p>
+                        <div class="content" id="content1">
+                            <p>Under OECD standards, the Master File provides a high-level overview of the MNE group's global business operations and transfer pricing policies.</p>
+                            <p>In Bahrain, while not yet a mandatory annual local filing for all, it is highly recommended to maintain this for audit readiness and consistency with global reporting.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="glass-card" onclick="toggleContent('content2', 'arrow2')">
+                        <span class="arrow" id="arrow2">▶ Local File</span>
+                        <p style="color:var(--text-slate)">Detailed information regarding specific local entity transactions.</p>
+                        <div class="content" id="content2">
+                            <p>The Local File complements the Master File by providing a detailed analysis of related party transactions specifically involving the Bahraini entity.</p>
+                            <p>This includes functional analysis (FAR), selection of TP methods, and benchmarking studies to justify the transfer prices applied.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="glass-card" onclick="toggleContent('content3', 'arrow3')">
+                        <span class="arrow" id="arrow3">▶ CbC Reporting</span>
+                        <p style="color:var(--text-slate)">Mandatory for groups with revenue exceeding BHD 342 Million.</p>
+                        <div class="content" id="content3">
+                            <p>In line with Ministerial Resolution No. 28 of 2021, MNE groups headquartered in Bahrain with consolidated revenues exceeding <strong>BHD 342 million</strong> must file a CbC Report.</p>
+                            <p><strong>Notifications:</strong> All constituent entities in Bahrain must submit a CbCR notification via the AEOI portal by the end of the financial year.</p>
+                            <p><strong>Filing:</strong> The CbC report itself is due within 12 months from the end of the MNE group's reporting financial year.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Our Bahrain TP Services</h2>
+            <div class="row g-4">
+                <div class="col-lg-3">
+                    <div class="glass-card text-center">
+                        <h5>CbCR Compliance</h5>
+                        <p style="color:var(--text-slate)">AEOI Portal notifications and report preparation.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="glass-card text-center">
+                        <h5>TP Health Check</h5>
+                        <p style="color:var(--text-slate)">Review of existing intercompany agreements.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="glass-card text-center">
+                        <h5>Documentation</h5>
+                        <p style="color:var(--text-slate)">Master and Local File proactive development.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="glass-card text-center">
+                        <h5>Global Advisory</h5>
+                        <p style="color:var(--text-slate)">Aligning Bahrain operations with international OECD rules.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="contact">
+        <div class="container">
+            <h2>Need Assistance in Bahrain?</h2>
+            <p style="color:var(--text-slate)">Reach out to our experts to ensure your Bahraini operations are fully compliant with CbCR and OECD standards.</p>
+            <a class="btn btn-accent mt-3">Contact Experts</a>
+        </div>
+    </section>
+
+    <section class="contact-footer">
+        <span class="text-warning text-uppercase fw-bold">Secure Your Future</span>
+        <h2 class="mt-3">Ready for a Professional Consultation?</h2>
+        <a href="mailto:md@hexatp.com" class="btn-main px-5 py-3 fs-5 mt-4">md@hexatp.com</a>
+        <p class="mt-4 text-secondary">Contact our Managing Director for a confidential consultation regarding Bahrain regulations.</p>
+    </section>
+
+    <footer>
+        © 2026 HexaTP – Transfer Pricing Intelligence Platform
+    </footer>
+
+    <script>
+        function toggleContent(contentId, arrowId) {
+            let content = document.getElementById(contentId);
+            let arrow = document.getElementById(arrowId);
+
+            if (content.style.display === "block") {
+                content.style.display = "none";
+                arrow.classList.remove("rotate");
+            } else {
+                // Close all other contents first (Optional: for a clean accordion effect)
+                document.querySelectorAll('.content').forEach(c => c.style.display = 'none');
+                document.querySelectorAll('.arrow').forEach(a => a.classList.remove('rotate'));
+                
+                content.style.display = "block";
+                arrow.classList.add("rotate");
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
